@@ -1,5 +1,5 @@
 context:
-  version: "0.3.0"
+  version: "0.4.0"
 
 package:
   name: spaday-fluent
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spaday-fluent/spaday_fluent-${{ version }}.tar.gz
-  sha256: 1e121e4a6494faa4009a7c46f8d002939665f033c83b8efe31a4ebbef912e657
+  sha256: e3130aea9ea64ce1af82295a93c4fcae39ff1b2142e918fd305808c0c40e5a82
 
 build:
   number: 0
